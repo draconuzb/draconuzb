@@ -1,13 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0f3d3e&height=150&text=Abduraxmon%20Isroilov&fontSize=44&fontColor=e6fffa&fontAlignY=42&desc=SYSADMIN%20%C2%B7%20DEVOPS%20%C2%B7%20IT-INFRA%20%C2%B7%20SECURITY&descSize=15&descAlignY=72&descColor=2dd4bf" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0f3d3e&height=190&text=Abduraxmon%20Isroilov&fontSize=46&fontColor=e6fffa&fontAlignY=38&desc=AI%20LAB%20%C2%B7%20SYSADMIN%20%C2%B7%20DEVOPS%20%C2%B7%20SECURITY&descSize=16&descAlignY=60&descColor=2dd4bf" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Linux+%2F+Windows+serverlar+%C2%B7+tarmoqlar+%C2%B7+IT-infratuzilma;AWS+EC2+%C2%B7+Docker+%C2%B7+CI%2FCD+%C2%B7+Nginx+%C2%B7+systemd;Pentest+%C2%B7+Recon+%2F+OSINT+%C2%B7+Vulnerability+assessment;Alomatni+emas%2C+asl+sababni+topaman" alt="typing" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=AI+Laboratory+Assistant+%40+Inha+University+Tashkent;Linux+%2F+Windows+serverlar+%C2%B7+tarmoqlar+%C2%B7+IT-infratuzilma;AWS+EC2+%C2%B7+Docker+%C2%B7+CI%2FCD+%C2%B7+Nginx+%C2%B7+systemd;Pentest+%C2%B7+Recon+%2F+OSINT+%C2%B7+Vulnerability+assessment;Alomatni+emas%2C+asl+sababni+topaman" alt="typing" /></a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Hozirgi_lavozim-AI_Laboratory_Assistant_%C2%B7_Inha_University_in_Tashkent-0f766e?style=for-the-badge&labelColor=0d1117&logo=googlescholar&logoColor=2dd4bf"/>
+
+<br/><br/>
 
 <a href="mailto:ourty77@gmail.com"><img src="https://img.shields.io/badge/ourty77@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=2dd4bf"/></a>
 <a href="https://t.me/isroilovxk"><img src="https://img.shields.io/badge/@isroilovxk-0d1117?style=flat-square&logo=telegram&logoColor=2dd4bf"/></a>
 <img src="https://img.shields.io/badge/Toshkent,_O%CA%BBzbekiston-0d1117?style=flat-square&logo=googlemaps&logoColor=2dd4bf"/>
 <img src="https://img.shields.io/badge/ochiq-SysAdmin_/_DevOps_/_Security-0f766e?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=draconuzb&style=flat-square&color=0f766e&label=profil+ko%27rishlar"/>
 
 </div>
 
@@ -16,8 +23,10 @@
 ```yaml
 $ whoami
 name:        Abduraxmon Isroilov
-role:        Tizim administratori · DevOps
+role:        AI Laboratory Assistant · SysAdmin / DevOps
+current:     AI Laboratory Assistant     @ Inha University in Tashkent (IUT)
 experience:
+  - hozir   AI Laboratory Assistant     @ Inha University in Tashkent
   - 3y 7m   IT sohasida amaliy tajriba
   - 1y 6m   Tizim administratori        @ O‘zR Yoshlar ishlari agentligi
   - 2y 1m   O‘qituvchi / SysAdmin        @ HAAD Learning Center (axborot xavfsizligi)
@@ -173,8 +182,14 @@ Hammasini o‘zim yozganman, serverga o‘zim chiqarganman va o‘zim yuritaman.
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=draconuzb&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9&count_private=true"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=draconuzb&layout=compact&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9&langs_count=8"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=draconuzb&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=draconuzb&layout=compact&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9&langs_count=8"/>
+
+<img height="165" src="https://streak-stats.demolab.com/?user=draconuzb&hide_border=true&background=0d1117&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=c9d1d9&dates=8b949e&sideNums=c9d1d9&currStreakNum=e6fffa&stroke=0f3d3e"/>
+
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=draconuzb&bg_color=0d1117&color=e6fffa&line=2dd4bf&point=e6fffa&area=true&area_color=0f3d3e&hide_border=true&custom_title=Kontribution%20faolligi"/>
 
 </div>
 
@@ -182,4 +197,6 @@ Hammasini o‘zim yozganman, serverga o‘zim chiqarganman va o‘zim yuritaman.
 
 <div align="center">
 <sub>Yangi imkoniyatlarga ochiqman: <b>SysAdmin · DevOps · IT-Infra · Security</b> — <a href="mailto:ourty77@gmail.com">ourty77@gmail.com</a> · <a href="https://t.me/isroilovxk">@isroilovxk</a></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d3e,100:0d1117&height=110&section=footer" width="100%"/>
 </div>
